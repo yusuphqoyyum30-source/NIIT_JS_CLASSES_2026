@@ -88,3 +88,5 @@ const results = products.filter(p =>
 console.log(cheap)
 console.log(available)
 console.log(results)
+
+console.log("this is me testing")
