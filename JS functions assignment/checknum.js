@@ -9,3 +9,5 @@ const checkNumber = (num)=>{
 checkNumber(23)
 checkNumber(34)
 checkNumber(46)
+
+console.log("this checks if a number is even or odd")
