@@ -28,3 +28,5 @@ if(PIN === "2345"){
 } else {
     console.log("Transaction Failed")
 }
+
+console.log("this is a conditional statement")
