@@ -28,3 +28,5 @@ console.log(calculate(5, 3, 2, (x, y, z) => x * y % z))
 // }
 
 // console.log(appendName("Esther", () => "NIIT IKD" + " Esther"))
+
+console.log("this is a callback function")
