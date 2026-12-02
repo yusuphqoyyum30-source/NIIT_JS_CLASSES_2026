@@ -26,3 +26,5 @@ for (let i = 1; i <= 50; i++) {
 for (let i = 1; i <= 12; i++){
     console.log(`5 * ${i}= ${i * 5}`)
 }
+
+console.log("this is a for loop")
