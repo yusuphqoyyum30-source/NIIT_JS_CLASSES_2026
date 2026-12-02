@@ -7,3 +7,5 @@ const checkWord = (palindromeWord)=>{
         console.log("This is not a palindrome")
     }console.log(reverseString)
 }
+
+console.log(checkWord("madam"))
